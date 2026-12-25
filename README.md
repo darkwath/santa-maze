@@ -6,4 +6,6 @@ Papá Noel contra Krampus. Un juego de ender, para mis niños.
 
 Funciona en el navegador del ordenador y del móvil (en horizontal). Hecho con [Godot](https://godotengine.org).
 
-Para uno o dos jugadores: en el ordenador, pulsa 2 en el título (W A S D y flechas, o dos mandos).
+Para uno o dos jugadores: en la misma pantalla (teclado, mandos o una tableta) o cada uno en su móvil u ordenador, con un código.
+
+La conexión entre aparatos usa [PeerJS](https://peerjs.com) (MIT).
