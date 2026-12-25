@@ -95,7 +95,7 @@ body {
 <meta name='apple-mobile-web-app-capable' content='yes'><meta name='mobile-web-app-capable' content='yes'>
 <style>#gira{display:none;position:fixed;inset:0;z-index:99;background:#0b0f2e;color:#fff;font:600 22px system-ui;align-items:center;justify-content:center;text-align:center;padding:2em}
 @media (orientation:portrait) and (pointer:coarse){#gira{display:flex}}</style>
-<script>addEventListener('DOMContentLoaded',function(){document.documentElement.lang='es';var g=document.createElement('div');g.id='gira';g.textContent='Gira el móvil para jugar a Santa Maze';document.body.appendChild(g)});
+<script>addEventListener('DOMContentLoaded',function(){document.documentElement.lang=navigator.language;var g=document.createElement('div');g.id='gira';g.textContent=({es:'Gira el móvil para jugar',ca:'Gira el móvil para jugar',gl:'Gira el móvil para jugar',eu:'Gira el móvil para jugar',fr:'Tourne ton téléphone pour jouer',de:'Dreh dein Handy, um zu spielen',it:'Gira il telefono per giocare',pt:'Roda o telemóvel para jogar'})[navigator.language.slice(0,2)]||'Turn your phone to play';document.body.appendChild(g)});
 addEventListener('touchend',function pc(){removeEventListener('touchend',pc,true);var d=document.documentElement;if(d.requestFullscreen)d.requestFullscreen().then(function(){return screen.orientation.lock('landscape')}).catch(function(){})},true);</script>
 	</head>
 	<body>
@@ -115,7 +115,7 @@ addEventListener('touchend',function pc(){removeEventListener('touchend',pc,true
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":5699300,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":7381496,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
