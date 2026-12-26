@@ -12,6 +12,6 @@ La conexión entre aparatos usa [PeerJS](https://peerjs.com) (MIT).
 
 ## Licencia
 
-© 2026 ender. Todos los derechos reservados: se puede jugar libremente, pero no copiar, modificar ni redistribuir el juego sin permiso.
+© 2026 ender. Santa Maze se publica con licencia [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es): se puede jugar, copiar y compartir gratis citando a ender, pero no venderlo ni repartir versiones modificadas.
 
 Los avisos de Godot, PeerJS y los demás componentes están en [licencias.txt](licencias.txt).
