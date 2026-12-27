@@ -96,7 +96,9 @@ body {
 <style>#gira{display:none;position:fixed;inset:0;z-index:99;background:#0b0f2e;color:#fff;font:600 22px system-ui;align-items:center;justify-content:center;text-align:center;padding:2em}
 @media (orientation:portrait) and (pointer:coarse){#gira{display:flex}}</style>
 <script>addEventListener('DOMContentLoaded',function(){document.documentElement.lang=navigator.language;var g=document.createElement('div');g.id='gira';g.textContent=({es:'Gira el móvil para jugar',ca:'Gira el móvil para jugar',gl:'Gira el móvil para jugar',eu:'Gira el móvil para jugar',fr:'Tourne ton téléphone pour jouer',de:'Dreh dein Handy, um zu spielen',it:'Gira il telefono per giocare',pt:'Roda o telemóvel para jogar'})[navigator.language.slice(0,2)]||'Turn your phone to play';document.body.appendChild(g)});
-addEventListener('touchend',function pc(){removeEventListener('touchend',pc,true);var d=document.documentElement;if(d.requestFullscreen)d.requestFullscreen().then(function(){return screen.orientation.lock('landscape')}).catch(function(){})},true);</script>
+addEventListener('touchend',function pc(){removeEventListener('touchend',pc,true);var d=document.documentElement;if(d.requestFullscreen)d.requestFullscreen().then(function(){return screen.orientation.lock('landscape')}).catch(function(){})},true);
+/* una visita, sin cookies ni el codigo de sala; solo en la web publicada */
+try{if(location.hostname==='darkwath.github.io'&&!localStorage.getItem('no-contar')){var q=new URLSearchParams({p:'/santa-maze/',t:'Santa Maze HD',s:screen.width,rnd:Math.random().toString(36).slice(2,7)});if(document.referrer){var r=new URL(document.referrer);q.set('r',r.origin+r.pathname)}if(navigator.webdriver)q.set('b',153);navigator.sendBeacon('https://endergames.goatcounter.com/count?'+q)}}catch(e){}</script>
 	</head>
 	<body>
 		<canvas id="canvas">
